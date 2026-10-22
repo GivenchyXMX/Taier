@@ -1,0 +1,130 @@
+taier-worker/taier-worker-api/pom.xml
+  s_2238aa37d5b58b::t_f5e36ed30e04a3 20
+  s_2238aa37d5b58b::t_6ee0cde8e1c7d3 21-25
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/RedisBaseComponentConfigCache.java
+  h_c19cdd304bb9a6 1-116
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ComponentConfigCacheFactory.java
+  s_2238aa37d5b58b::t_51bb4a1ecb8385 42-43,47,50-52,58
+  h_c19cdd304bb9a6 41,56-57,67,69
+  s_2238aa37d5b58b::t_1b8b697273e497 44,60-62
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-22,25-36,39-40,46,48-49,59,63-66,68,70-74
+  s_2238aa37d5b58b::t_470fd8e1b81579 23-24,37-38,45,53-55
+taier-data-develop/pom.xml
+  s_2238aa37d5b58b::t_234ef73ee6822a 27-31
+  s_2238aa37d5b58b::t_6764d3cd4d9a6f 26
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/NoopBaseComponentConfigCache.java
+  h_c19cdd304bb9a6 1-38
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/LocalZkBaseComponentConfigCache.java
+  h_c19cdd304bb9a6 1-60
+taier-data-develop/src/main/java/com/dtstack/taier/develop/config/RedissonClientConfig.java
+  s_2238aa37d5b58b::t_234ef73ee6822a 1-51
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/scheduler/AbstractJobScanningScheduler.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 33,60,104
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/zookeeper/ZkService.java
+  s_b46f83fdf24b29::t_58dd0c520048ad 28,66,96,202,219,262,283,326-327,357-358
+  h_c19cdd304bb9a6 46,48-51,65,158-170,194,204,331-337
+  s_9a5885629c338e::t_491cd59b59c020 203,328-330
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/utils/LocalCacheUtil.java
+  h_c19cdd304bb9a6 49
+  s_b46f83fdf24b29::t_ed51b96c2644dd 22,31,59,115,131,145,192
+taier-worker/taier-worker-api/src/main/java/com/dtstack/taier/pluginapi/lock/RedisLockService.java
+  s_2238aa37d5b58b::t_6ee0cde8e1c7d3 1-90
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/FailoverStrategy.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 41,77,112,130-131,190,215,252,328,365,404
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/listener/PluginLeaderElectionService.java
+  s_b46f83fdf24b29::t_f01087a2b9ac00 36,41,55,59,68,83,85,125,139,150,155,168,187-191,194,203,213-218
+  h_c19cdd304bb9a6 38,97-101,112-114,117,122-123,126-131,144,146,204,236,245-246
+  s_b46f83fdf24b29::t_f6295b11b77cc5 156,167,169
+  s_b46f83fdf24b29::t_817eb0f454a23a 90-92,145,243
+  s_b46f83fdf24b29::t_fd782015d40a77 22-24,27-28,45-46,48,52,54,63-67,69-76,79-80,141-143,147-149,151-152,170-172,182-186,192-193,195-198,200,244
+  s_b46f83fdf24b29::t_89b855cc5fd3a5 1-21,25-26,29,32,34-35,39-40,42-44,47,49-51,53,56-58,60-62,77-78,81-82,84,86-89,93-95,102-111,115,118-121,132-136,157-166,173-181,199,247
+  s_b46f83fdf24b29::t_1209123d39c726 30-31,33,37,96,116,201-202,205,207-212,219-235,237-242
+  s_b46f83fdf24b29::t_ffb66d8950cb12 124,206
+  s_b46f83fdf24b29::t_32ced27275aab2 137-138,140,153-154
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ZkCacheClient.java
+  s_b46f83fdf24b29::t_ed51b96c2644dd 1-37,39-54,56-59,61-114
+  h_c19cdd304bb9a6 38,55,60
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ComponentConfigService.java
+  h_c19cdd304bb9a6 125
+  s_2238aa37d5b58b::t_d65528e939a6dc 26,57,109-110,126
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/BaseComponentCache.java
+  h_c19cdd304bb9a6 1-45
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/elector/NodeServiceFactory.java
+  s_b46f83fdf24b29::t_609c07dcc14303 1-43,45-47
+  s_b46f83fdf24b29::t_210616a0c4ec5b 44
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/elector/PluginLockInitializer.java
+  s_b46f83fdf24b29::t_742144e98d50d7 27,32
+  s_b46f83fdf24b29::t_2d5cdbbb83d130 24,36,38-39,44-47
+  s_b46f83fdf24b29::t_609c07dcc14303 1-23,25-26,28-31,33-35,37,40-43,48-51
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/console/ConsoleService.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 62,112,131
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/listener/JobSchedulerListener.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 30,76,93
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ComponentConfigCache.java
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-28,30
+  h_c19cdd304bb9a6 29
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/zookeeper/watcher/LocalCacheWatcher.java
+  s_2238aa37d5b58b::t_d65528e939a6dc 39,41-42
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/JobPartitioner.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 24,46,62,92,130
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/distribute/TaskTypeCycTimeScheduleJobDistributeStrategy.java
+  s_b46f83fdf24b29::t_84e3dbb18e2dd3 25,47,65
+taier-common/src/main/java/com/dtstack/taier/common/env/EnvironmentContext.java
+  h_c19cdd304bb9a6 38,379-399
+  h_c19cdd304bb9a6 400
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/console/ConsoleComponentService.java
+  s_16bc61fe56b925::t_ad7b2a4b15787e 1320
+taier-scheduler/pom.xml
+  s_9a5885629c338e::t_c3f4fa89431121 44-49
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/elector/INodeService.java
+  s_9a5885629c338e::t_81c434612af573 1-35
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/zookeeper/data/BrokerHeartNode.java
+  s_9a5885629c338e::t_bd9bf1f3339d3d 31-40
+pom.xml
+  h_c19cdd304bb9a6 31,69-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3c104b566eebf72a5036aac9e8abed92d8ad17d",
+  "prompts": {},
+  "humans": {
+    "h_c19cdd304bb9a6": {
+      "author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_16bc61fe56b925": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15e13-9747-7ce3-acd9-ded22c57e540",
+        "model": "unknown"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    },
+    "s_2238aa37d5b58b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15df4-1ffb-74c0-82fe-8b397c98a495",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    },
+    "s_9a5885629c338e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15d03-bc30-7fb0-8bee-103d95bffecd",
+        "model": "unknown"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    },
+    "s_b46f83fdf24b29": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15817-da4b-7b50-88f5-909c750562d1",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  }
+}
