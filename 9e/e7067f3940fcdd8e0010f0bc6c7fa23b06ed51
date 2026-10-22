@@ -1,0 +1,78 @@
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/NoopComponentConfigCache.java
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-38
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/RedisComponentConfigCache.java
+  s_2238aa37d5b58b::t_1b8b697273e497 46-47,49,52-53,108,114
+  s_2238aa37d5b58b::t_cef8d0377b25be 99
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-45,48,50-51,54-98,100-107,109-113,115-116
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/utils/LocalCacheUtil.java
+  s_2238aa37d5b58b::t_d65528e939a6dc 114
+taier-worker/taier-worker-api/src/main/java/com/dtstack/taier/pluginapi/lock/RedisLockService.java
+  s_2238aa37d5b58b::t_6ee0cde8e1c7d3 1-90
+taier-data-develop/pom.xml
+  s_2238aa37d5b58b::t_234ef73ee6822a 27-31
+  s_2238aa37d5b58b::t_6764d3cd4d9a6f 26
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ComponentConfigService.java
+  s_2238aa37d5b58b::t_d65528e939a6dc 26-27,58,60-61,112-113,128-129
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/zookeeper/watcher/LocalCacheWatcher.java
+  s_2238aa37d5b58b::t_d65528e939a6dc 39,41-42
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/listener/PluginLeaderElectionService.java
+  s_b46f83fdf24b29::t_fd782015d40a77 22-24,27-28,42-43,46,50,53,62-75,78-79,140-142,146-151,169-171,181-191,193,230
+  s_b46f83fdf24b29::t_1209123d39c726 30-31,33,36,99,119,194-195,197-221,223-228
+  h_c19cdd304bb9a6 90,100-104,115-117,120,125-130,143,145,222,231-232
+  s_b46f83fdf24b29::t_32ced27275aab2 136-139,152-154
+  s_b46f83fdf24b29::t_f6295b11b77cc5 155,166-168
+  s_b46f83fdf24b29::t_935defe9423d84 196
+  s_b46f83fdf24b29::t_817eb0f454a23a 89,93-95,144,229
+  s_b46f83fdf24b29::t_89b855cc5fd3a5 1-21,25-26,29,32,34-35,37-41,44-45,47-49,51-52,54-61,76-77,80-88,91-92,96-98,105-114,118,121-124,131-135,156-165,172-180,192,233
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ComponentConfigCache.java
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-30
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/elector/NodeServiceProxy.java
+  h_c19cdd304bb9a6 26-27,38-39,75-76
+  s_b46f83fdf24b29::t_c93160a9e0802b 1-20,22-25,28-37,40-63,68-72,79,85-86
+  s_b46f83fdf24b29::t_935defe9423d84 65
+  s_b46f83fdf24b29::t_1209123d39c726 21,64,66-67,73-74,77-78,80-84
+taier-worker/taier-worker-api/pom.xml
+  s_2238aa37d5b58b::t_6ee0cde8e1c7d3 21-25
+  s_2238aa37d5b58b::t_f5e36ed30e04a3 20
+taier-data-develop/src/main/java/com/dtstack/taier/develop/config/RedissonClientConfig.java
+  s_2238aa37d5b58b::t_234ef73ee6822a 1-51
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/LocalZkComponentConfigCache.java
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-60
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ComponentConfigCacheFactory.java
+  s_2238aa37d5b58b::t_1b8b697273e497 44,60-62
+  s_2238aa37d5b58b::t_51bb4a1ecb8385 42-43,47,50-52,58,67
+  s_2238aa37d5b58b::t_02cf2d2edddd87 1-22,25-36,39-41,46,48-49,56,59,63-66,68-74
+  s_2238aa37d5b58b::t_470fd8e1b81579 23-24,37-38,45,53-55,57
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/cache/component/ComponentCacheInvalidationService.java
+  s_2238aa37d5b58b::t_d72db9ae53a697 1-26,28-34,36-48,50-52,54-56,58-60,62-64
+  s_2238aa37d5b58b::t_568742b3943a79 27,35,49,53,57,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9ee7067f3940fcdd8e0010f0bc6c7fa23b06ed51",
+  "prompts": {},
+  "humans": {
+    "h_c19cdd304bb9a6": {
+      "author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  },
+  "sessions": {
+    "s_2238aa37d5b58b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15df4-1ffb-74c0-82fe-8b397c98a495",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    },
+    "s_b46f83fdf24b29": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15817-da4b-7b50-88f5-909c750562d1",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  }
+}
