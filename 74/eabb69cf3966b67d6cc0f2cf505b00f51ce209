@@ -1,0 +1,197 @@
+pom.xml
+  s_72f13559f280f4::t_f080283478d81b 37
+build/mvn-build.sh
+  s_72f13559f280f4::t_f080283478d81b 9-12
+build/mvn-build-datadevelop.sh
+  s_72f13559f280f4::t_f080283478d81b 2,5,7-9
+taier-scheduler/pom.xml
+  s_72f13559f280f4::t_f080283478d81b 45-47
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/listener/PluginLeaderElectionService.java
+  s_72f13559f280f4::t_f080283478d81b 21-33
+build/mvn-build-plugins.sh
+  s_72f13559f280f4::t_f080283478d81b 7-10
+taier-elector/README.md
+  s_72f13559f280f4::t_5c0d165a3a0975 1-22
+taier-elector/pom.xml
+  s_72f13559f280f4::t_4312c2dceede4e 1-42
+taier-elector/taier-elector-client/pom.xml
+  s_72f13559f280f4::t_4baca3b36da5cb 1-26
+taier-elector/taier-elector-client/src/main/java/com/dtstack/taier/elector/client/ElectorClientCache.java
+  s_72f13559f280f4::t_89a33bc180f647 1-141
+taier-elector/taier-elector-common/pom.xml
+  s_72f13559f280f4::t_0bb6c62d0f4c4e 1-40
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/cache/client/ClassLoaderCache.java
+  s_72f13559f280f4::t_324f4a7b7f2dcb 1-142
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/cache/client/RealClientCache.java
+  s_72f13559f280f4::t_bf1ed4f8c3951f 1-217
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/cache/client/factory/HeartBeatCheckClientFactory.java
+  s_72f13559f280f4::t_e4e9a221f6b170 1-63
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/cache/client/factory/HeartBeatClientFactory.java
+  s_72f13559f280f4::t_1bbbb4181aa00d 1-63
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/cache/client/factory/LeaderLatchClientFactory.java
+  s_72f13559f280f4::t_8f4b249bf8f2a1 1-63
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/callback/ClassLoaderCallBack.java
+  s_72f13559f280f4::t_a718b60e67f32b 1-20
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/callback/ClassLoaderCallBackMethod.java
+  s_72f13559f280f4::t_5ff974463247fd 1-51
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/classloader/ElectorClassLoader.java
+  s_72f13559f280f4::t_e493db2cd1f9fb 1-108
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/client/heartbeat/IFailoverListener.java
+  s_72f13559f280f4::t_fd1417b419e6f7 1-20
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/client/heartbeat/IHeartBeatCheckService.java
+  s_72f13559f280f4::t_ab49b9f9fb4e34 1-37
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/client/heartbeat/IHeartBeatService.java
+  s_72f13559f280f4::t_8e6c96b40bbc94 1-44
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/client/leaderlatch/ILeaderLatch.java
+  s_72f13559f280f4::t_40b5883f08a999 1-38
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/client/leaderlatch/ILeaderLatchListener.java
+  s_72f13559f280f4::t_2316d779cd25af 1-15
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/component/DefaultHeartBeatPath.java
+  s_72f13559f280f4::t_5502db122cdb73 1-41
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/component/HeartBeatCheckSetting.java
+  s_72f13559f280f4::t_4208e3b5205b39 1-126
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/config/leaderelector/RdbmsLeaderLatchSetting.java
+  s_72f13559f280f4::t_b9252f1c5df4b3 1-148
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/constant/ElectorConstant.java
+  s_72f13559f280f4::t_a0175a105a8ec9 1-33
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/config/leaderlatch/LeaderLatchConfig.java
+  s_72f13559f280f4::t_5187cbd92bd42a 1-98
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/source/AbstractELectorDTO.java
+  s_72f13559f280f4::t_755112650adea9 1-20
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/source/IElectorSource.java
+  s_72f13559f280f4::t_c983a4abd62bdb 1-41
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/source/MysqlElectorDTO.java
+  s_72f13559f280f4::t_17dd6e11b2d642 1-26
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/source/RdbmsELectorDTO.java
+  s_72f13559f280f4::t_225a77171c6bdc 1-67
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/dto/source/ZookeeperELectorDTO.java
+  s_72f13559f280f4::t_db1396f80ef57e 1-28
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/exception/ElectorClientException.java
+  s_72f13559f280f4::t_73e0eae582a2c5 1-22
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/exception/ElectorLoaderException.java
+  s_72f13559f280f4::t_4fe544fdcedaae 1-22
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/source/DataBaseType.java
+  s_72f13559f280f4::t_0cba119fd4e0a8 1-38
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/source/ElectorSourceType.java
+  s_72f13559f280f4::t_77a6bc7fe918b5 1-84
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/util/CommonUtil.java
+  s_72f13559f280f4::t_a4ea319c0bc112 1-14
+taier-elector/taier-elector-common/src/main/java/com/dtstack/taier/elector/common/util/PublicUtil.java
+  s_72f13559f280f4::t_e9d98483b83bca 1-238
+taier-elector/taier-elector-plugins/pom.xml
+  s_72f13559f280f4::t_dc6e1e92a8ec0f 1-36
+taier-elector/taier-elector-plugins/taier-elector-core/pom.xml
+  s_72f13559f280f4::t_321e509c292b9c 1-31
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/base/heartbeat/BaseHeartBeatCheckService.java
+  s_72f13559f280f4::t_3ce511d5afbef1 1-383
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/base/heartbeat/BaseHeartBeatService.java
+  s_72f13559f280f4::t_a02184c83335b4 1-195
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/base/heartbeat/domain/HeartBeatNode.java
+  s_72f13559f280f4::t_b20c7418191196 1-100
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/base/leaderlatch/BaseLeaderLatch.java
+  s_72f13559f280f4::t_7b3c680b91af4c 1-228
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/exception/HeartBeatException.java
+  s_72f13559f280f4::t_e68d907c43d187 1-35
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/exception/LeaderElectorException.java
+  s_72f13559f280f4::t_87c8b8d53f3ee2 1-39
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/util/NodeUtil.java
+  s_72f13559f280f4::t_d3569430b084d5 1-20
+taier-elector/taier-elector-plugins/taier-elector-core/src/main/java/com/dtstack/taier/elector/core/util/ThreadExecutorUtil.java
+  s_72f13559f280f4::t_9c2abcfc8165fd 1-68
+taier-elector/taier-elector-plugins/taier-elector-mysql/pom.xml
+  s_72f13559f280f4::t_b61487bc967e47 1-97
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/MysqlHeartBeatCheckService.java
+  s_72f13559f280f4::t_c20bc6133e0d81 1-70
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/MysqlHeartBeatService.java
+  s_72f13559f280f4::t_c67ee5c8c608b3 1-112
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/MysqlLeaderLatch.java
+  s_72f13559f280f4::t_e0a4202c6ce67d 1-339
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/MysqlLeaderLatch2.java
+  s_72f13559f280f4::t_d7a3678925ef71 1-58
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/constant/MysqlElectorConstant.java
+  s_72f13559f280f4::t_108902ea264a40 1-7
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/dao/JdbcMysqlLeaderLatchRepository.java
+  s_72f13559f280f4::t_3aa93638671e16 1-202
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/dao/MysqlLeaderLatchRepository.java
+  s_72f13559f280f4::t_795b780c76cb12 1-59
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/java/com/dtstack/taier/elector/mysql/util/MysqlRepositoryFactory.java
+  s_72f13559f280f4::t_f8e9de1973fac1 1-53
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.heartbeat.IHeartBeatCheckService
+  s_72f13559f280f4::t_887aa80e989073 1
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.heartbeat.IHeartBeatService
+  s_72f13559f280f4::t_d08a331d9ece5a 1
+taier-elector/taier-elector-plugins/taier-elector-mysql/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.leaderlatch.ILeaderLatch
+  s_72f13559f280f4::t_383d7496b80764 1
+taier-elector/taier-elector-plugins/taier-elector-rdbms/pom.xml
+  s_72f13559f280f4::t_22c21bc5860a5c 1-26
+taier-elector/taier-elector-plugins/taier-elector-rdbms/src/main/java/com/dtstack/taier/elector/rdbms/leaderlatch/RdbmsLeaderLatch.java
+  s_72f13559f280f4::t_bfae9b1967c05d 1-366
+taier-elector/taier-elector-plugins/taier-elector-rdbms/src/main/java/com/dtstack/taier/elector/rdbms/leaderlatch/pojo/LeaderLatch.java
+  s_72f13559f280f4::t_b340bcd28aa09e 1-70
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/pom.xml
+  s_72f13559f280f4::t_20b59729d8dcc6 1-95
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/java/com/dtstack/taier/elector/zookeeper/ZookeeperHeartBeatCheckService.java
+  s_72f13559f280f4::t_9ddd52af82bdcc 1-60
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/java/com/dtstack/taier/elector/zookeeper/ZookeeperHeartBeatService.java
+  s_72f13559f280f4::t_f8b5f34fc3d62f 1-86
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/java/com/dtstack/taier/elector/zookeeper/ZookeeperLeaderLatch.java
+  s_72f13559f280f4::t_be98015d2681b1 1-218
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/java/com/dtstack/taier/elector/zookeeper/parser/ZookeeperLeaderLatchConfigParser.java
+  s_72f13559f280f4::t_0a627c40464a1b 1-30
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/java/com/dtstack/taier/elector/zookeeper/util/ZkUtil.java
+  s_72f13559f280f4::t_589fefaecbce10 1-81
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.heartbeat.IHeartBeatCheckService
+  s_72f13559f280f4::t_d89b843c5e5d97 1
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.heartbeat.IHeartBeatService
+  s_72f13559f280f4::t_b4f57c40097a55 1
+taier-elector/taier-elector-plugins/taier-elector-zookeeper/src/main/resources/META-INF/services/com.dtstack.taier.elector.common.client.leaderlatch.ILeaderLatch
+  s_72f13559f280f4::t_d0d4fd3abd3a89 1
+taier-elector/taier-elector-test/pom.xml
+  s_72f13559f280f4::t_6cf9bc6425c413 1-16
+taier-elector/taier-elector-test/taier-elector-client-test/pom.xml
+  s_72f13559f280f4::t_4a0554be55b34b 1-17
+taier-elector/taier-elector-test/taier-elector-client-test/src/main/java/com/dtstack/taier/elector/client/ClientTest.java
+  s_72f13559f280f4::t_dda3aea6e38f55 1-32
+taier-elector/taier-elector-test/taier-elector-client-test/src/main/resources/logback.xml
+  s_72f13559f280f4::t_eaa5af992ff54a 1-40
+taier-elector/taier-elector-test/taier-elector-client-test/src/test/java/com/dtstack/taier/elector/client/BaseElectorClientTest.java
+  s_72f13559f280f4::t_f0c82e8d4e813e 1-78
+taier-elector/taier-elector-test/taier-elector-client-test/src/test/java/com/dtstack/taier/elector/client/MysqlElectorClientTest.java
+  s_72f13559f280f4::t_627159f8f95451 1-93
+taier-elector/taier-elector-test/taier-elector-client-test/src/test/java/com/dtstack/taier/elector/client/ZookeeperElectorClientTest.java
+  s_72f13559f280f4::t_e0f2c9fb74e94f 1-81
+taier-elector/taier-elector-test/taier-elector-mysql-test/pom.xml
+  s_72f13559f280f4::t_5139ca6fe43d97 1-17
+taier-elector/taier-elector-test/taier-elector-mysql-test/src/main/resources/logback.xml
+  s_72f13559f280f4::t_fe1c2e151c2c69 1-40
+taier-elector/taier-elector-test/taier-elector-mysql-test/src/test/java/elector/MysqlLBasicTest.java
+  s_72f13559f280f4::t_f16be034fddee4 1-93
+taier-elector/taier-elector-test/taier-elector-mysql-test/src/test/java/elector/MysqlLeaderLatchTest.java
+  s_72f13559f280f4::t_ee6a5cb313c230 1-89
+taier-elector/taier-elector-test/taier-elector-mysql-test/src/test/java/elector/base/BaseLeaderElectorTest.java
+  s_72f13559f280f4::t_f9e16716d25e7c 1-75
+taier-elector/taier-elector-test/taier-elector-zookeeper-test/pom.xml
+  s_72f13559f280f4::t_8d441c51bef661 1-16
+taier-elector/taier-elector-test/taier-elector-zookeeper-test/src/main/resources/logback.xml
+  s_72f13559f280f4::t_ed44f799c3f65b 1-40
+taier-elector/taier-elector-test/taier-elector-zookeeper-test/src/test/java/elector/ZookeeperBasicTest.java
+  s_72f13559f280f4::t_b3b29144764f32 1-91
+taier-elector/taier-elector-test/taier-elector-zookeeper-test/src/test/java/elector/base/BaseLeaderElectorTest.java
+  s_72f13559f280f4::t_0eee1d6917b5a3 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "74eabb69cf3966b67d6cc0f2cf505b00f51ce209",
+  "prompts": {},
+  "sessions": {
+    "s_72f13559f280f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de09-5f7b-7071-9637-b3965ce6a03c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  }
+}
