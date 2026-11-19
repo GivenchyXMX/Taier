@@ -1,0 +1,20 @@
+conf/logback.xml
+  s_84fe27084b42fb::t_3218e6f58138de 80-84,90-124
+  s_84fe27084b42fb::t_3f842ffa6ff92c 85-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d24aeefb42c61853b6dae4bfbd6f0d8b50d6788f",
+  "prompts": {},
+  "sessions": {
+    "s_84fe27084b42fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edb5-835a-7441-a710-2f3b44bea2b9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "jiuwei <jiuwei@dtstack.com>"
+    }
+  }
+}
