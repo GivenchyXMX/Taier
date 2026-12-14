@@ -1,0 +1,166 @@
+taier-datasource/taier-datasource-api/src/main/java/com/dtstack/taier/datasource/api/client/IClient.java
+  s_5ab4210b5cf041::t_41db213ee9e3f8 79-84
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ScriptService.java
+  s_5ab4210b5cf041::t_36ac0ccd80ea7f 3,37,47-52,65-66,102-109,113,148-149,161-162,190-193,198-218,220-230,252
+  s_5ab4210b5cf041::t_cffcc713efe21f 4,11,24-25,32-33,45-46,231-251
+  s_5ab4210b5cf041::t_28a249814452cf 100
+  s_5ab4210b5cf041::t_34fe31f970ac53 219
+  s_5ab4210b5cf041::t_53a6dcb65a2170 67
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/dto/schedule/SavaTaskDTO.java
+  s_5ab4210b5cf041::t_56abd98ad2bbba 22,33-41
+taier-dao/src/main/java/com/dtstack/taier/dao/domain/ChainParamType.java
+  s_5ab4210b5cf041::t_751df254c3b928 19-20,22-32
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18,21
+taier-dao/src/main/java/com/dtstack/taier/dao/domain/Task.java
+  s_5ab4210b5cf041::t_5e6a318413b580 61
+  s_5ab4210b5cf041::t_56abd98ad2bbba 62-71,414
+taier-data-develop/src/main/java/com/dtstack/taier/develop/vo/develop/query/DevelopTaskResourceParamVO.java
+  s_5ab4210b5cf041::t_5e6a318413b580 123
+  s_5ab4210b5cf041::t_56abd98ad2bbba 124-133
+taier-datasource/taier-datasource-plugin/taier-datasource-plugin-hdfs3/src/main/java/com/dtstack/taier/datasource/plugin/hdfs3/client/HdfsFileClient.java
+  s_5ab4210b5cf041::t_34fe31f970ac53 785
+taier-worker/taier-worker-plugin/script/script-standalone/src/main/java/com/dtstack/taier/ScriptJob.java
+  s_5ab4210b5cf041::t_34fe31f970ac53 3,8-11,56-57,66-67,77,100-111
+  s_5ab4210b5cf041::t_aee90827948a03 112-113
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/HiveChainParamService.java
+  s_5ab4210b5cf041::t_e8661ac8001add 26,40,42-44,112,115,120-141,149,152
+  s_5ab4210b5cf041::t_5af0d568bbefe6 1-25,27-39,41,45-81,85-98,100-111,113-114,116-119,142-148,150-151,153-157,159-169
+  s_5ab4210b5cf041::t_8db2ea7d8695c9 82-84,99,158
+taier-data-develop/src/main/java/com/dtstack/taier/develop/vo/develop/result/DevelopTaskGetTaskByIdResultVO.java
+  s_5ab4210b5cf041::t_56abd98ad2bbba 134-143
+  s_5ab4210b5cf041::t_5e6a318413b580 133
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ChainParamSupport.java
+  s_5ab4210b5cf041::t_7cdd186e1fd909 63-66
+  s_5ab4210b5cf041::t_e8661ac8001add 72,87-91
+  s_5ab4210b5cf041::t_59d707e4e822ef 56-59
+  s_5ab4210b5cf041::t_8db2ea7d8695c9 82-86
+  s_5ab4210b5cf041::t_dd225981a3ea73 1-55,60-62,67-71,73-81,92-93
+taier-dao/src/main/java/com/dtstack/taier/dao/domain/ScheduleJobChainOutputParam.java
+  s_5ab4210b5cf041::t_751df254c3b928 19-31,37,39,136
+  s_5ab4210b5cf041::t_a43ddea7c90c8f 40-86,135
+  s_5ab4210b5cf041::t_543b734df9ea4e 32-36,38,87-134
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18
+sql/1.5/1.5_increment.sql
+  s_5ab4210b5cf041::t_0d536dcae15525 114
+  s_5ab4210b5cf041::t_751df254c3b928 100-102,104,106-107,113,115-119,123-124,129-130,133-134
+  s_5ab4210b5cf041::t_56abd98ad2bbba 135-136
+  s_5ab4210b5cf041::t_543b734df9ea4e 103,109-112,120-122,125-128,131-132
+  s_5ab4210b5cf041::t_5e6a318413b580 105,108
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ScheduleChainParamService.java
+  s_5ab4210b5cf041::t_fc668dc8c586af 164
+  s_5ab4210b5cf041::t_9492f952fddf5c 1-20,23-24,27-40,45,48,52,58,60,62,64-68,81-84,86-89,92-95,97-100,105-107,117-122,124-130,132-135,140-143,145-146,155,176,178-180,183,185-186,188,199-203,207-208,211-214,217-220,223-226,460-480,482,492-493,500-502
+  s_5ab4210b5cf041::t_dd225981a3ea73 123,193,379
+  s_5ab4210b5cf041::t_cffcc713efe21f 53,420
+  s_5ab4210b5cf041::t_02258a27721305 44,54-55,63,70-77,111-116,268-316,319,321-339,483-488,495
+  s_5ab4210b5cf041::t_543b734df9ea4e 187,204-206,209,221,481
+  s_5ab4210b5cf041::t_30f6413c887901 56,144,177
+  s_5ab4210b5cf041::t_e8661ac8001add 22,57,190,373-378,412-419,421-431,434,438,440-441,489-491
+  s_5ab4210b5cf041::t_59d707e4e822ef 41-43,46-47,51,69,78-80,317-318,340-360
+  s_5ab4210b5cf041::t_23f85bb654ae4d 21,59,61,131,136,181-182,184,192,194-198,210,215-216,222,245-246,361-362,364-368,372,380-410,444-459
+  s_5ab4210b5cf041::t_67853d42ce3ae8 25,49-50,85,90-91,96,139,147-148,151-154,189,191,363,369,371,432-433,435-436,439,442-443,494,496,498-499
+  s_5ab4210b5cf041::t_28a249814452cf 26,101-104,108-110,137-138,156-163,165-175,227-244,247-267,320,497
+  s_5ab4210b5cf041::t_8db2ea7d8695c9 149-150,370,411,437
+taier-scheduler/src/test/java/com/dtstack/taier/scheduler/service/ScheduleChainParamServiceTest.java
+  s_5ab4210b5cf041::t_a919be0672fb00 24,42,323-395
+  s_5ab4210b5cf041::t_e5417233918f93 245-246,249-313
+  s_5ab4210b5cf041::t_eab7fd07b77604 44
+  s_5ab4210b5cf041::t_dd225981a3ea73 121
+  s_5ab4210b5cf041::t_8be784856d3858 21-22,37,63-68,70
+  s_5ab4210b5cf041::t_91e517b35e831e 23,38,49-50,61-62,69,71-72,145-148,158-168,170-188,195-196,198-202,204-222
+  s_5ab4210b5cf041::t_60e5b0399cf87e 43,127-142,144
+  s_5ab4210b5cf041::t_25370810bbd1c6 54-55,90-91,98-100,103-104,116,143
+  s_5ab4210b5cf041::t_67853d42ce3ae8 77-78
+  s_5ab4210b5cf041::t_dbf3b8ccb3c1c7 1-20,26-34,36,39-41,45-48,52-53,56-60,73-76,79-89,92-97,101-102,105-115,117-120,122-126,396-397
+  s_5ab4210b5cf041::t_7cdd186e1fd909 25,35,51,223-243,247-248,314-322
+  s_5ab4210b5cf041::t_51eab4db065a61 149-157,169,189-194,197,203,244
+taier-worker/taier-worker-plugin/spark/spark-sql-proxy/src/main/java/com/dtstack/taier/sql/main/SqlProxy.java
+  s_5ab4210b5cf041::t_8db2ea7d8695c9 27,37-38,64-66,92-98
+taier-ui/src/interface.ts
+  s_5ab4210b5cf041::t_eaa2b8dc0c1a1f 222
+taier-data-develop/src/main/java/com/dtstack/taier/develop/cron/ChainParamClearCron.java
+  s_5ab4210b5cf041::t_59d707e4e822ef 1-49,51-76
+  s_5ab4210b5cf041::t_b0c0609fa17745 50
+taier-dao/src/main/java/com/dtstack/taier/dao/domain/ScheduleTaskChainParam.java
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18
+  s_5ab4210b5cf041::t_a43ddea7c90c8f 40-102,135
+  s_5ab4210b5cf041::t_751df254c3b928 19-35,136
+  s_5ab4210b5cf041::t_543b734df9ea4e 36-39,103-134
+taier-ui/src/pages/rightBar/taskParams.tsx
+  s_5ab4210b5cf041::t_5e6a318413b580 85,158-160
+  s_5ab4210b5cf041::t_eaa2b8dc0c1a1f 153-157,161-170
+taier-data-develop/src/main/java/com/dtstack/taier/develop/vo/develop/query/DevelopJobStartSyncVO.java
+  s_5ab4210b5cf041::t_fd1649022afbfa 43-53
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ScheduleActionService.java
+  s_5ab4210b5cf041::t_fc668dc8c586af 175
+  s_5ab4210b5cf041::t_59d707e4e822ef 71,187
+  s_5ab4210b5cf041::t_9492f952fddf5c 539
+  s_5ab4210b5cf041::t_28a249814452cf 291
+  s_5ab4210b5cf041::t_30f6413c887901 128-130
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/develop/impl/DevelopJobService.java
+  s_5ab4210b5cf041::t_fd1649022afbfa 30,49,97-98,110-113,125-127,277-278,282-285,302-315,317-332
+  s_5ab4210b5cf041::t_b0c0609fa17745 316
+  s_5ab4210b5cf041::t_ddc218db937c3f 333
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/executor/RdbJobExecutor.java
+  s_5ab4210b5cf041::t_8db2ea7d8695c9 107
+  s_5ab4210b5cf041::t_dd225981a3ea73 35,113-115
+  s_5ab4210b5cf041::t_23f85bb654ae4d 36,45-47,69-70,77,104,106,108,119
+  s_5ab4210b5cf041::t_67853d42ce3ae8 23,105,109-112,116-118
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/develop/impl/DevelopTaskService.java
+  s_5ab4210b5cf041::t_eaa2b8dc0c1a1f 136,682,709,714-715,717-719,721,727,737-739
+  s_5ab4210b5cf041::t_fd1649022afbfa 544,740
+  s_5ab4210b5cf041::t_56abd98ad2bbba 529,741-769
+  s_5ab4210b5cf041::t_b8a13b5f8ec5a5 41,49
+  s_5ab4210b5cf041::t_46f3b742f4c52f 688,710-713,716,720,722-726,728-736
+taier-datasource/taier-datasource-plugin/taier-datasource-plugin-rdbms/src/main/java/com/dtstack/taier/datasource/plugin/rdbms/AbsRdbmsClient.java
+  s_5ab4210b5cf041::t_41db213ee9e3f8 60,170-176,193,196,200-201,215,238,294,312-346
+  s_5ab4210b5cf041::t_eab7fd07b77604 239,290
+  s_5ab4210b5cf041::t_d281b0a0b88608 347
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/develop/saver/AbstractTaskSaver.java
+  s_5ab4210b5cf041::t_eaa2b8dc0c1a1f 198
+  s_5ab4210b5cf041::t_46f3b742f4c52f 205
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/service/ScheduleJobService.java
+  s_5ab4210b5cf041::t_30f6413c887901 330
+  s_5ab4210b5cf041::t_fc668dc8c586af 508
+  s_5ab4210b5cf041::t_9492f952fddf5c 107-109,355,358-362
+taier-data-develop/src/main/java/com/dtstack/taier/develop/service/schedule/TaskService.java
+  s_5ab4210b5cf041::t_543b734df9ea4e 201,219,224,227-231
+  s_5ab4210b5cf041::t_dd225981a3ea73 42,49,90-92,161,203-216
+  s_5ab4210b5cf041::t_56abd98ad2bbba 158,200,202,217-218,220-223,225-226,232-240
+  s_5ab4210b5cf041::t_b8a13b5f8ec5a5 21,29-30,35,58,87-88
+  s_5ab4210b5cf041::t_89aa5717e3bdd4 89
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/jobdealer/JobStatusDealer.java
+  s_5ab4210b5cf041::t_34fe31f970ac53 48,214-215,218-223,225
+  s_5ab4210b5cf041::t_51eab4db065a61 50,104,216-217,224,226-228,360
+  s_5ab4210b5cf041::t_cffcc713efe21f 53,245-247
+taier-data-develop/src/main/java/com/dtstack/taier/develop/vo/develop/query/DevelopJobStartSqlVO.java
+  s_5ab4210b5cf041::t_fd1649022afbfa 48-58
+taier-dao/src/main/java/com/dtstack/taier/dao/mapper/ScheduleTaskChainParamMapper.java
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18
+  s_5ab4210b5cf041::t_751df254c3b928 19-25
+taier-ui/src/utils/extensions.tsx
+  s_5ab4210b5cf041::t_fc668dc8c586af 72-73,79,88,120-121
+taier-scheduler/src/main/java/com/dtstack/taier/scheduler/server/pipeline/ChainParamRenderer.java
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18,25,35
+  s_5ab4210b5cf041::t_440abacc6e8628 19-24,26-34,36-66
+taier-dao/src/main/java/com/dtstack/taier/dao/mapper/ScheduleJobChainOutputParamMapper.java
+  s_5ab4210b5cf041::t_751df254c3b928 19-25
+  s_5ab4210b5cf041::t_5e6a318413b580 1-18
+taier-data-develop/src/main/java/com/dtstack/taier/develop/controller/develop/DevelopJobController.java
+  s_5ab4210b5cf041::t_fd1649022afbfa 58-59,96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1fa67efa68ed1531e94740d1e624cd8aa9dd299a",
+  "prompts": {},
+  "sessions": {
+    "s_5ab4210b5cf041": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235cb-4e02-72a3-a2f7-982140e7cb61",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yuechen <yuechen@dtstack.com>"
+    }
+  }
+}
